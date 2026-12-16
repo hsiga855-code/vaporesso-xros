@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaporesso XROS Pod Kits: A Simple Step Up From Disposables</title>
+<meta name="description" content="A simple guide to Vaporesso XROS pod kits: how refillable pods work, choosing nic salt strength, and which XROS kit suits you.">
+<style>
+:root{
+  --ink:#0a0f24;--navy:#121a45;--violet:#7a3cff;--violet-d:#5b21d6;--lime:#2ee6c0;
+  --bg:#f6f7fb;--card:#fff;--text:#2a2f4a;--muted:#6b7090;--line:#e4e6f2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:17px}
+a{color:var(--violet-d);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:var(--violet)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* Header - single line */
+header{background:var(--ink);position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px;flex-wrap:nowrap;white-space:nowrap}
+.logo{font-size:20px;font-weight:800;color:#fff;text-decoration:none;letter-spacing:.3px}
+.logo span{color:var(--lime)}
+.nav nav{display:flex;gap:26px;align-items:center}
+.nav nav a{color:#cfd3f5;text-decoration:none;font-size:15px;font-weight:500}
+.nav nav a:hover{color:var(--lime)}
+.btn{display:inline-block;background:var(--lime);color:var(--ink)!important;padding:10px 20px;border-radius:999px;font-weight:700;text-decoration:none!important;font-size:15px}
+.btn:hover{background:#6ff5da}
+
+/* Hero */
+.hero{background:radial-gradient(circle at 85% 20%,rgba(122,60,255,.6),transparent 45%),linear-gradient(135deg,var(--ink),var(--navy));color:#fff;padding:90px 0 100px}
+.hero .grid{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
+.tag{display:inline-block;background:rgba(46,230,192,.15);color:var(--lime);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;margin-bottom:20px}
+.hero h1{font-size:clamp(32px,4.6vw,54px);line-height:1.12;margin-bottom:22px;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{color:#d5d8f7;font-size:18.5px;max-width:680px}
+.hero p a{color:var(--lime)}
+.hero .cta{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+.ghost{border:2px solid rgba(255,255,255,.35);color:#fff!important;padding:10px 22px;border-radius:999px;text-decoration:none!important;font-weight:600;font-size:15px}
+.ghost:hover{border-color:var(--lime);color:var(--lime)!important}
+.stats{display:grid;gap:14px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px 24px;backdrop-filter:blur(6px)}
+.stat b{display:block;font-size:30px;color:var(--lime);line-height:1.1}
+.stat span{font-size:14px;color:#c4c8ee}
+
+/* Body */
+main{padding:70px 0 40px}
+.layout{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:start}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:38px 40px;margin-bottom:28px;box-shadow:0 8px 30px rgba(20,26,58,.05)}
+.sec h2{font-size:28px;color:var(--ink);margin-bottom:14px;line-height:1.25}
+.sec h2::before{content:"";display:block;width:46px;height:5px;border-radius:4px;background:linear-gradient(90deg,var(--violet),var(--lime));margin-bottom:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--bg);border-radius:16px;padding:20px}
+.step i{font-style:normal;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--violet);color:#fff;font-weight:800;margin-bottom:10px}
+.step h3{font-size:17px;color:var(--ink);margin-bottom:4px}
+.step p{font-size:15px;color:var(--muted)}
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}
+.f{border:1px solid var(--line);border-radius:16px;padding:20px;transition:.25s}
+.f:hover{transform:translateY(-4px);border-color:var(--violet);box-shadow:0 12px 26px rgba(108,76,255,.15)}
+.f h3{color:var(--ink);font-size:17px;margin-bottom:4px}
+.f p{font-size:15px;color:var(--muted)}
+.callout{background:linear-gradient(135deg,var(--violet),var(--violet-d));color:#fff;border-radius:16px;padding:22px 26px;margin-top:20px}
+.callout b{color:var(--lime)}
+.callout a{color:var(--lime)}
+.kits{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}
+.kit{border-radius:18px;padding:24px;background:var(--ink);color:#d5d8f7}
+.kit h3{color:#fff;font-size:19px;margin-bottom:6px}
+.kit small{color:var(--lime);font-weight:700;letter-spacing:.6px;text-transform:uppercase;font-size:12px}
+.buy{background:linear-gradient(135deg,var(--ink),var(--navy));color:#e1e3fb;border:none}
+.buy h2{color:#fff}
+.buy a{color:var(--lime)}
+
+aside .box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;margin-bottom:22px;position:sticky;top:90px}
+aside h4{color:var(--ink);font-size:17px;margin-bottom:10px}
+aside ul{list-style:none}
+aside li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:15px}
+aside li:last-child{border:none}
+aside li::before{content:"✓ ";color:var(--violet);font-weight:800}
+
+.warn{background:#fff7e0;border:1px solid #f3dc8c;color:#6a5310;border-radius:16px;padding:18px 24px;font-size:15px;text-align:center;font-weight:600}
+
+/* Footer */
+footer{background:var(--ink);color:#aab0dc;margin-top:50px;padding:60px 0 26px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h5{color:#fff;font-size:16px;margin-bottom:14px}
+footer a{color:#aab0dc;text-decoration:none;font-weight:400;display:block;padding:4px 0;font-size:15px}
+footer a:hover{color:var(--lime)}
+.social{display:flex;gap:12px;margin-top:16px}
+.social a{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;padding:0}
+.social a:hover{background:var(--lime)}
+.social svg{width:19px;height:19px;fill:#fff}
+.social a:hover svg{fill:var(--ink)}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;font-size:13.5px;text-align:center}
+
+@media(max-width:960px){
+  .hero .grid,.layout,.fgrid{grid-template-columns:1fr}
+  .steps,.feat,.kits{grid-template-columns:1fr}
+  .nav nav a:not(.btn){display:none}
+  aside .box{position:static}
+}
+@media(max-width:560px){.sec{padding:26px 22px}.hero{padding:60px 0 70px}}
+
+/* Anchor text colours */
+.hero p a{color:var(--lime);text-decoration:none;border-bottom:2px solid var(--lime);font-weight:700;padding-bottom:1px}
+.hero p a:hover{background:rgba(46,230,192,.18);color:#fff}
+.sec a:not(.btn){color:var(--violet-d);text-decoration:none;border-bottom:2px solid var(--violet);background:linear-gradient(transparent 60%,rgba(46,230,192,.35) 0);font-weight:700}
+.sec a:not(.btn):hover{background:var(--violet);color:#fff}
+.sec .callout a:not(.btn),.sec.buy a:not(.btn){color:var(--lime);background:none;border-bottom:2px solid var(--lime)}
+.sec .callout a:not(.btn):hover,.sec.buy a:not(.btn):hover{background:rgba(46,230,192,.2);color:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="https://highrockvapeswholesale.ie/">High Rock <span>Vapes</span></a>
+    <nav>
+      <a href="#how">How It Works</a>
+      <a href="#why">Why Vaporesso</a>
+      <a href="#strength">Strength</a>
+      <a href="#kits">XROS Kits</a>
+      <a class="btn" href="https://highrockvapeswholesale.ie/collections/vaporesso">Shop Now</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="tag">Vape Guide · Ireland</span>
+      <h1>Vaporesso XROS Pod Kits: A Simple Step Up <em>From Disposables</em></h1>
+      <p>People who have used disposables for years often assume a refillable kit will be complicated. It is not. A <a href="https://highrockvapeswholesale.ie/collections/vaporesso">Vaporesso vapes in Ireland</a> XROS pod kit is small, fills in about a minute and works well with nic salts. With single-use vapes ending in Ireland on 24 January 2027, it is a sensible next step for anyone who wants more control over flavour and strength.</p>
+      <div class="cta">
+        <a class="btn" href="#how">See How It Works</a>
+        <a class="ghost" href="#kits">Compare XROS Kits</a>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>~1 min</b><span>to fill a pod</span></div>
+      <div class="stat"><b>10mg / 20mg</b><span>smooth nic salt strengths</span></div>
+      <div class="stat"><b>Next-day</b><span>delivery on eligible orders</span></div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <div class="wrap layout">
+    <div>
+      <section class="sec" id="how">
+        <h2>How a refillable pod kit works</h2>
+        <p>The pod is empty when you buy it. You fill it from a 10ml bottle, wait about five minutes for the coil to soak, and then vape. When the pod runs low, you refill it. You are not tied to one brand of pod or one flavour.</p>
+        <div class="steps">
+          <div class="step"><i>1</i><h3>Fill</h3><p>Fill the empty pod from a 10ml bottle.</p></div>
+          <div class="step"><i>2</i><h3>Wait</h3><p>Give the coil about five minutes to soak.</p></div>
+          <div class="step"><i>3</i><h3>Vape &amp; refill</h3><p>Top up whenever the pod runs low.</p></div>
+        </div>
+      </section>
+
+      <section class="sec" id="why">
+        <h2>Why people choose Vaporesso</h2>
+        <div class="feat">
+          <div class="f"><h3>Compact</h3><p>The XROS range is made for pockets and bags.</p></div>
+          <div class="f"><h3>Easy to fill</h3><p>The fill port is designed to be simple.</p></div>
+          <div class="f"><h3>Works with nic salts</h3><p>Nic salts give a smooth hit at 10mg and 20mg.</p></div>
+          <div class="f"><h3>Lower running cost</h3><p>One 10ml bottle fills several pods.</p></div>
+        </div>
+        <div class="callout">Looking for more choice? Many adult vapers pair their kit with a wide selection of bottles from <a href="https://highrockvapeswholesale.ie/">High Rock Vapes Wholesale</a>, so flavours and strengths are always easy to swap.</div>
+      </section>
+
+      <section class="sec" id="strength">
+        <h2>Choosing a strength</h2>
+        <p>If you used 20mg disposables, a <b>20mg nic salt</b> will feel closest. If you want to cut down later, swap to a lower-strength bottle in the same device.</p>
+      </section>
+
+      <section class="sec" id="kits">
+        <h2>Which XROS kit</h2>
+        <p>The range includes smaller and larger kits, such as the XROS 3 Nano and the XROS Cube. Start with the smaller one if you want the lightest option. Choose a larger one if you want more battery between charges.</p>
+        <div class="kits">
+          <div class="kit"><small>Lightest option</small><h3>XROS 3 Nano</h3><p>The smaller kit for easy carrying.</p></div>
+          <div class="kit"><small>More battery</small><h3>XROS Cube</h3><p>A larger kit for longer use between charges.</p></div>
+        </div>
+      </section>
+
+      <section class="sec buy" id="buy">
+        <h2>Where to buy</h2>
+        <p>Browse the full range of <a href="https://highrockvapeswholesale.ie/collections/vaporesso">Vaporesso vapes in Ireland</a>, then pick a bottle of nic salts to go with it. Sets can be ordered together so your first fill is ready when the kit arrives.</p>
+        <p style="margin-top:12px">Orders ship from High Rock Vapes Wholesale with next-day delivery across Ireland on eligible orders.</p>
+        <p style="margin-top:20px"><a class="btn" href="https://highrockvapeswholesale.ie/collections/vaporesso" style="color:var(--ink)">Shop Vaporesso Kits</a></p>
+      </section>
+
+      <div class="warn">⚠ Contains nicotine, which is highly addictive. For adults aged 18 and over only.</div>
+    </div>
+
+    <aside>
+      <div class="box">
+        <h4>Quick Summary</h4>
+        <ul>
+          <li>Pod fills in about a minute</li>
+          <li>Wait ~5 minutes before first use</li>
+          <li>Works with 10mg and 20mg nic salts</li>
+          <li>Several pod fills per 10ml bottle</li>
+          <li>Small and large kits available</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="logo" href="https://highrockvapeswholesale.ie/" style="font-size:22px;color:#fff;font-weight:800;padding:0">High Rock <span>Vapes</span></a>
+        <p style="margin-top:12px;font-size:15px">Vaping kits and nic salts for adults across Ireland, with next-day delivery on eligible orders.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a>
+          <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM17.2 6.1a1.1 1.1 0 1 0 0 2.200 1.1 1.1 0 0 0 0-2.200zM12 3c-2.500 0-2.800 0-3.800.1-1 0-1.700.2-2.300.4a4.600 4.600 0 0 0-1.700 1.100A4.600 4.600 0 0 0 3.100 6.300c-.2.600-.4 1.300-.4 2.300C2.600 9.600 2.600 9.900 2.600 12s0 2.400.1 3.400c0 1 .2 1.700.4 2.300.2.600.6 1.200 1.100 1.700s1.100.9 1.700 1.100c.6.2 1.300.4 2.300.4 1 .1 1.300.1 3.800.1s2.800 0 3.800-.1c1 0 1.700-.2 2.300-.4a4.600 4.600 0 0 0 2.800-2.800c.2-.6.4-1.300.4-2.300.1-1 .1-1.300.1-3.400s0-2.400-.1-3.400c0-1-.2-1.700-.4-2.300a4.600 4.600 0 0 0-1.100-1.700 4.600 4.600 0 0 0-1.700-1.100c-.6-.2-1.300-.4-2.300-.4C14.800 3 14.500 3 12 3zm0 1.600c2.400 0 2.700 0 3.700.1.900 0 1.400.2 1.700.3.400.2.700.4 1 .7.300.3.500.6.700 1 .1.300.3.800.3 1.700.1 1 .1 1.300.1 3.700s0 2.700-.1 3.700c0 .9-.2 1.400-.3 1.700-.2.400-.4.700-.7 1-.3.300-.6.500-1 .7-.3.100-.8.300-1.700.3-1 .1-1.300.1-3.700.1s-2.700 0-3.700-.1c-.9 0-1.400-.2-1.700-.3-.4-.2-.7-.4-1-.7-.3-.3-.5-.6-.7-1-.1-.3-.3-.8-.3-1.700-.1-1-.1-1.300-.1-3.700s0-2.700.1-3.700c0-.9.2-1.400.3-1.700.2-.4.4-.7.7-1 .3-.3.6-.5 1-.7.3-.1.8-.3 1.700-.3 1-.1 1.300-.1 3.700-.1z"/></svg></a>
+          <a href="https://x.com/" aria-label="X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.800 3h3l-6.500 7.500L22 21h-6l-4.700-6.100L5.900 21h-3l7-8L2.500 3h6.100l4.200 5.600zm-1 16.200h1.700L7.700 4.700H5.900z"/></svg></a>
+          <a href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.200 3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <a href="#how">How It Works</a>
+        <a href="#why">Why Vaporesso</a>
+        <a href="#strength">Choosing a Strength</a>
+        <a href="#kits">XROS Kits</a>
+      </div>
+      <div>
+        <h5>Shop</h5>
+        <a href="https://highrockvapeswholesale.ie/collections/vaporesso">Vaporesso Vapes</a>
+        <a href="https://highrockvapeswholesale.ie/">Home</a>
+      </div>
+    </div>
+    <div class="copy">© 2026 High Rock Vapes Wholesale. Contains nicotine, which is highly addictive. For adults aged 18 and over only.</div>
+  </div>
+</footer>
+
+</body>
+</html>
